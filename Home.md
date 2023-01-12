@@ -1,5 +1,8 @@
 Welcome to the machine-learning wiki!
 
+### Shortcut to Advanced Topics
+[[Feature-Scaling]]
+
 ## Linear Regression
 <img width="461" alt="lin-regression" src="https://user-images.githubusercontent.com/30515738/210688591-31c36c8f-e02e-42f8-ab58-a6ff55a7b1a9.png">
 
