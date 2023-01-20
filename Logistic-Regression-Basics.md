@@ -22,3 +22,12 @@
 - We also know that `z = w.x + b`
 - Hence w.x + b >= 0 predicts the decision to be 1 otherwise 0
 - For more complex functions higher order polynomial functions can be used instead of the simple linear example above. A polynomial function example - `f(x) = g(x**2 + x -1)`
+
+
+## Cost Function
+- The cost function used in linear regression can not be used here as the prediction function f(x) is sigmoid function, that would distort the shape of gradient descent graph
+- Hence a logarithmic function fits better as a cost function
+
+<img width="1203" alt="Screen Shot 2023-01-19 at 10 23 19 PM" src="https://user-images.githubusercontent.com/30515738/213612701-592038c5-9d5b-4496-853b-8cc988acd090.png">
+
+
