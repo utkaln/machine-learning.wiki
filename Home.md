@@ -4,4 +4,5 @@ Welcome to the machine-learning wiki!
 - Linear Regression [Basics](Linear-Regression-Basics)
 - Linear Regression [[Feature-Scaling]]
 - Logistic Regression (Classification) [Basics](Logistic-Regression-Basics)
+- [[Concepts-of-Fitness-and-Regularization]]
 
