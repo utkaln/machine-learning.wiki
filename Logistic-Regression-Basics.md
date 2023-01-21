@@ -30,4 +30,8 @@
 
 <img width="1203" alt="Screen Shot 2023-01-19 at 10 23 19 PM" src="https://user-images.githubusercontent.com/30515738/213612701-592038c5-9d5b-4496-853b-8cc988acd090.png">
 
+## Logistic Gradient Descent
+- Gradient Descent calculation is same as that of Linear Regression
+
+<img width="828" alt="Screen Shot 2023-01-21 at 11 15 55 AM" src="https://user-images.githubusercontent.com/30515738/213876104-da36273d-8649-4fa7-a078-b27310e64487.png">
 
