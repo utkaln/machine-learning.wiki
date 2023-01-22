@@ -24,6 +24,8 @@
 
 ## Gradient Descent with Regularization - Logistic Regression
 
+- The cost function is same as above with the only difference is that the function f is a sigmoid function in Logistic Regression
+
 
 
 
