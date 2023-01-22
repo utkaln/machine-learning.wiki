@@ -20,6 +20,19 @@
 <img width="1111" alt="Screen Shot 2023-01-22 at 11 02 55 AM" src="https://user-images.githubusercontent.com/30515738/213926465-781be1ab-f3ae-41cd-8fc0-32c2af9c6ba3.png">
 
 
+## Gradient Descent with Regularization - Linear Regression
+- Original Equation for Gradient Descent
+
+- Equation for Gradient Descent with Regularization
+
+
+## Gradient Descent with Regularization - Logistic Regression
+- Original Equation for Gradient Descent
+
+- Equation for Gradient Descent with Regularization
+
+
+
 
 
 
