@@ -17,16 +17,23 @@
 - Usual practice is to not reduce value of b 
 
 
-## Gradient Descent with Regularization - Linear Regression
+## Cost Function with Regularization - Linear Regression / Logistic Regression
 
 <img width="979" alt="Screen Shot 2023-01-22 at 1 59 05 PM" src="https://user-images.githubusercontent.com/30515738/213934559-53134759-2157-4367-a9dd-cd9c723fb013.png">
 
 
-## Gradient Descent with Regularization - Logistic Regression
 
 - The cost function is same as above with the only difference is that the function f is a sigmoid function in Logistic Regression
 
 
+## Gradient Descent with Regularization - Linear Regression / Logistic Regression
+- Repeat until converge
+<img width="871" alt="Screen Shot 2023-01-22 at 7 46 36 PM" src="https://user-images.githubusercontent.com/30515738/213949640-6ce7490f-7762-4aed-8ccc-99e11ae9ef51.png">
+
+
+### Partial derivatives required for Gradient Descent
+- Gradient calculation (partial derivatives) are almost identical between Linear and Logistic regression with only difference is how function `f(x)` is calculated
+<img width="446" alt="Screen Shot 2023-01-22 at 7 47 52 PM" src="https://user-images.githubusercontent.com/30515738/213949691-b1025a4d-3d0a-48ab-98f4-3a6f4f019aa5.png">
 
 
 
