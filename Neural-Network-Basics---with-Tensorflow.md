@@ -21,7 +21,7 @@ _ *Important* : NumPy handles 1D vectors using simple array representation, but 
 
 | Mathematical Representation | NumPy Format | Tensorflow Format | 
 | --- | --- | --- |
-| 2x3 matrix: `[[1 2 3][4 5 6]]` | 2D vector: `np.array([[1,2,3],[4,5,6]])` | `Tensor([[1.0 2.0 3.0], [4.0 5.0 6.0]], shape=(2, 3), dtype=float32)` |
+| 2x3 matrix: `[[1 2 3][4 5 6]]` | 2D vector: `np.array([[1,2,3],[4,5,6]])` | `Tensor([[1.0 2.0 3.0] [4.0 5.0 6.0]], shape=(2, 3), dtype=float32)` |
 | row vector aka 1x2 matrix: `[1 2]` | 2D vector: `np.array([[1,2]])` | `Tensor([[1.0 2.0]], shape=(1, 2), dtype=float32)` |
 | simple array `1 2` | 1D vector: `np.array([1,2])` | NA |
 
