@@ -26,5 +26,45 @@ _ *Important* : NumPy handles 1D vectors using simple array representation, but 
 | simple array `1 2` | 1D vector: `np.array([1,2])` | NA |
 
 
- 
+## Computation using Tensorflow
+### Step 1: Data Setup
+```py
+X = np.array([[185.32  12.69], [259.92  11.87] ...])
+Y = np.array([[1.],[0.]])
+```
+
+### Step 2: Normalize Data
+- Fitting weights to the data will work faster if data is normalized (similar to feature scaling)
+- `Normalization` is done using Keras - 
+- Next step after normalization is to let the model `Adapt` to the normalized data
+- *REMEMBER* to apply the same normalization to any new future data for prediction to work accurately
+
+```py
+norm_1 = tf.keras.layers.Normalization(axis=-1)
+norm_1.adapt(X)
+Xn = norm_1(X)
+```
+
+### Step 3: Replicate Data
+- Replicate training data to bigger set, so that the optimization can be found early with less number of iterations
+
+```py
+Xt = np.tile(Xn, (1000,1))
+Yt = np.tile(Y, (1000,1))
+```
+
+### Step 4: Apply Tensorflow
+```py
+model = Sequential(
+  [
+    tf.keras.Input(shape=(2,)),
+    Dense(3, activation='sigmoid', name='layer1')
+    Dense(1, activation='sigmoid', name='layer2')
+  ]
+)
+
+model.summary()
+```
+
+
  
