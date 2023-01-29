@@ -1,0 +1,30 @@
+## Neural Network Basics
+- Neural network can be simplified to understand as a multilayer prediction with each layer having a linear or log regression
+- Input X to a layer for computation of f(X) is the output of the previous layer
+
+## Tensorflow
+- Tensorflow provides libraries for Neural Network calculations
+- It is important to understand the difference in syntax between Num Py and Tensorflow to use the concepts
+_ *Important* : NumPy handles 1D vectors using simple array representation, but Tensorflow handles everything as 2D matrix (row, column)
+- Simple notation of calculating a layer in Tensorflow 
+  ```py
+   # Define a neural net layer with 3 neurons, and function type as log regression
+   layer_1 = Dense(units=3, activation='sigmoid')
+
+   # Calculate prediction (output of layer 1) a1 by using input from previous layer x
+   a1 = layer_1(x)
+   ```
+   Output is displayed as:
+   ```py
+   tf.Tensor([[0.2 0.7 0.3]], shape=(1, 3), dtype=float32)
+   ```
+
+| Mathematical Representation | NumPy Format | Tensorflow Format | 
+| --- | --- | --- |
+| 2x3 matrix: `[[1 2 3][4 5 6]]` | 2D vector: `np.array([[1,2,3],[4,5,6]])` | Tensor([[1.0 2.0 3.0], [4.0 5.0 6.0]], shape=(2, 3), dtype=float32) |
+| row vector aka 1x2 matrix: `[1 2]` | 2D vector: `np.array([[1,2]])` | Tensor([[1.0 2.0]], shape=(1, 2), dtype=float32) |
+| simple array `1 2` | 1D vector: `np.array([1,2])` | NA |
+
+
+ 
+ 
