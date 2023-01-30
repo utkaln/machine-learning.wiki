@@ -8,9 +8,30 @@ Welcome to the machine-learning wiki!
 - [[Neural-Network-Basics]]
 - Basics of [[Matrix-Multiplication]]
 
+## Types of Activation
+| Name | Representation | Pros | Cons | 
+| --- | --- | --- | --- | 
+| Linear Regression | `f(x) = w*x + b` | Expected output is continuous number value | Slow to find Gradient Descent | 
+| Logistic Regression (sigmoid) | `f(x) = 1/ (1 + np.exp(-(w*x + b)` | Expected output has binary classification | Slow to find Gradient Descent |
+| ReLU | `f(x) = max (0, (w*x + b))` | Expected output has only zero or positive values (no negative number output) | Attention required to ensure negative output is not a real possibility | 
 
-## Basics of Training Data for Prediction
+
+## Choice of Model (Activation Function)
+- This is more applicable to Neural Network
+- The choice is dependent on the output of the layer
+
+| Output type | Layer Type | Choice of Activation | 
+| --- | --- | --- |
+| Regression | Outer (Final) | `Linear Regression` |
+| Classification | Outer (Final) | `Logistic Regression` |
+| Regression with no Negative value | Outer (Final) | `ReLU` |
+| Any Type | Hidden (middle) | `ReLU` |
+
+
+
+## Steps of Training Data for Prediction
 - Contrast between Logistic Regression (Using Numpy) vs. Neural Network (using Tensorflow)
+- This example uses `Logistic Regression` for illustration purpose. Other than defining model every other step stays the same regardless of what activation function is chosen
 
 | Step | Logistic Regression | Neural Network | 
 | --- | --- | --- |
