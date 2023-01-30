@@ -53,7 +53,7 @@ Xt = np.tile(Xn, (1000,1))
 Yt = np.tile(Y, (1000,1))
 ```
 
-### Step 4: Apply Tensorflow
+### Step 4: Build Tensorflow Model
 ```py
 model = Sequential(
   [
@@ -65,6 +65,24 @@ model = Sequential(
 
 model.summary()
 ```
+
+### Step 5: Apply Model to Compute Loss
+```py
+model.compile(
+    loss = tf.keras.losses.BinaryCrossentropy(),
+    optimizer = tf.keras.optimizers.Adam(learning_rate=0.01),
+)
+```
+
+
+### Step 6: Fit to Model (Gradient Descent)
+- Take the loss from the previous function and fit data into the model by finding Gradient Descent
+```py
+model.fit(Xt, Yt, epochs=10,)
+```
+
+
+
 [Full Code Reference Here](https://github.com/utkaln/machine-learning/blob/main/neural-network/BasicNeuralLogReg.py)
 
 
