@@ -65,6 +65,7 @@ model = Sequential(
 
 model.summary()
 ```
+[Full Code Reference Here](https://github.com/utkaln/machine-learning/blob/main/neural-network/BasicNeuralLogReg.py)
 
 
  
