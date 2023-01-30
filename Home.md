@@ -15,6 +15,11 @@ Welcome to the machine-learning wiki!
 | Logistic Regression (sigmoid) | `f(x) = 1/ (1 + np.exp(-(w*x + b)` | Expected output has binary classification | Slow to find Gradient Descent |
 | ReLU | `f(x) = max (0, (w*x + b))` | Expected output has only zero or positive values (no negative number output) | Attention required to ensure negative output is not a real possibility | 
 
+- Other less known activation functions are : 
+  - tan h
+  - LeakyReLU
+  - Swish
+
 
 ## Choice of Model (Activation Function)
 - This is more applicable to Neural Network
