@@ -42,5 +42,5 @@ model.compile(loss=SparseCategoricalCrossEntropy(from_logits=True))
 | Multiclass | Multi-label | 
 | --- | --- | 
 | NOT Mutually Exclusive | Mutually Exclusive | 
-| Output can take classification values more than 2 | Output takes a shape of binary vectors [[1],[0],[0]] |
+| Output can take classification values more than 2 | Output takes a shape of binary vectors `[[1],[0],[0]]` |
 | One output impacts probability of other outputs | One output does not impact probability of other outputs |
