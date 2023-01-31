@@ -15,3 +15,22 @@ loss =
 -log a2 if y = 2 
 ...
 ```
+
+## Implementation with Tensorflow
+- Important to note is that when calculation of done a as a prior step to calculating loss, the round off error can provide inaccurate results
+- To rectify the round off error, it is suggested to use the `z` value calculation directly into loss calculation
+- The above is achieved in Tensorflow code with few minimal modifications
+  - Instead of using activation = `softmax` use activation = `linear`
+  - in model.compile send additional attribute `from_logits=True`
+
+```py
+model = Sequential([
+  Dense(units = 20, activation = 'relu')
+  Dense(units = 10, activation = 'relu')
+  Dense(units = 5, activation = 'linear') # use linear instead of softmax
+])
+
+# Loss calculation
+model.compile(loss=SparseCategoricalCrossEntropy(from_logits=True))
+
+```
