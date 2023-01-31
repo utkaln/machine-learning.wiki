@@ -16,6 +16,10 @@ loss =
 ...
 ```
 
+## Multi-label Classification
+- This is very different than multi class classification
+- This is a a vector of binary classifications
+
 ## Implementation with Tensorflow
 - Important to note is that when calculation of done a as a prior step to calculating loss, the round off error can provide inaccurate results
 - To rectify the round off error, it is suggested to use the `z` value calculation directly into loss calculation
