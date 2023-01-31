@@ -16,10 +16,6 @@ loss =
 ...
 ```
 
-## Multi-label Classification
-- This is very different than multi class classification
-- This is a a vector of binary classifications
-
 ## Implementation with Tensorflow
 - Important to note is that when calculation of done a as a prior step to calculating loss, the round off error can provide inaccurate results
 - To rectify the round off error, it is suggested to use the `z` value calculation directly into loss calculation
@@ -38,3 +34,13 @@ model = Sequential([
 model.compile(loss=SparseCategoricalCrossEntropy(from_logits=True))
 
 ```
+
+## Multi-label Classification
+- This is very different than multi class classification
+- This is a a vector of binary classifications
+
+| Multiclass | Multi-label | 
+| --- | --- | 
+| NOT Mutually Exclusive | Mutually Exclusive | 
+| Output can take classification values more than 2 | Output takes a shape of binary vectors [[1],[0],[0]] |
+| One output impacts probability of other outputs | One output does not impact probability of other outputs |
