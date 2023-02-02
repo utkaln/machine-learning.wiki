@@ -1,3 +1,5 @@
+Shorcut to [[Neural-Network-Basics]]
+
 ## Gradient Descent replaced with Adam Optimizer
 - Gradient Descent can be further optimized to automatically choose better Learning Rate aka `alpha` 
 - This is done by choosing Adam Optimizer instead of traditional Gradient Descent equation with a manual input for learning rate
