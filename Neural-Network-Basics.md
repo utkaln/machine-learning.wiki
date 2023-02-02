@@ -1,3 +1,4 @@
+Shortcut to [[Neural-Network-Advanced]]
 ## Neural Network Basics
 - Neural network can be simplified to understand as a multilayer prediction with each layer having a linear or log regression
 - Input X to a layer for computation of f(X) is the output of the previous layer
