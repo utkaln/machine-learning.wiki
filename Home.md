@@ -6,6 +6,7 @@ Welcome to the machine-learning wiki!
 - Logistic Regression (Classification) [Basics](Logistic-Regression-Basics)
 - [[Concepts-of-Fitness-and-Regularization]]
 - [[Neural-Network-Basics]]
+- [[Neural-Network-Advanced]]
 - Basics of [[Matrix-Multiplication]]
 
 ## Types of Activation
