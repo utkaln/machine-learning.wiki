@@ -8,6 +8,7 @@ Welcome to the machine-learning wiki!
 - [[Neural-Network-Basics]]
 - [[Neural-Network-Advanced]]
 - Basics of [[Matrix-Multiplication]]
+- [[Model-Evaluation-and-Selection-Steps]]
 
 ## Types of Activation
 | Name | Representation | Pros | Cons | 
