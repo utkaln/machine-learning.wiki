@@ -1,6 +1,6 @@
 Welcome to the machine-learning wiki!
 
-## Shortcut to Advanced Topics
+## Links to Topics
 - Linear Regression [Basics](Linear-Regression-Basics)
 - Linear Regression [[Feature-Scaling]]
 - Logistic Regression (Classification) [Basics](Logistic-Regression-Basics)
@@ -9,6 +9,9 @@ Welcome to the machine-learning wiki!
 - [[Neural-Network-Advanced]]
 - Basics of [[Matrix-Multiplication]]
 - [[Model-Evaluation-and-Selection-Steps]]
+
+## Ideal Models
+
 
 ## Types of Activation
 | Name | Representation | Pros | Cons | 
