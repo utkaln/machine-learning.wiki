@@ -60,6 +60,7 @@
 
 ![bias-variance-reg-Page-2](https://user-images.githubusercontent.com/30515738/216845357-fc184f2f-1f12-4e8d-aef7-c93be49d70a7.png)
 
+* Note: Larger Network always performs better than smaller network as long as regularization factor is chosen correctly
 
 
 
