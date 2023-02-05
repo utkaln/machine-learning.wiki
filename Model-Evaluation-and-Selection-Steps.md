@@ -45,5 +45,17 @@
 ![bias-variance-reg v1](https://user-images.githubusercontent.com/30515738/216837106-9be19ada-d16c-41b7-908d-40be6ac21257.png)
 
 
+## Reduce Bias and Variance
+
+* Possible options for reducing bias or variance are:
+  * Get more training examples
+  * Try with smaller set of training data
+  * Get additional features
+  * Add polynomial degrees
+  * Decrease Lambda (Regularization factor)
+  * Increase Lambda (Regularization factor)
+
+
+
 
 
