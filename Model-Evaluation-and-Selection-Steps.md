@@ -47,14 +47,18 @@
 
 ## Reduce Bias and Variance
 
-* Possible options for reducing bias or variance are:
-  * Get more training examples
-  * Try with smaller set of training data
-  * Get additional features
-  * Add polynomial degrees
-  * Decrease Lambda (Regularization factor)
-  * Increase Lambda (Regularization factor)
+| Options | Concern Addressed | 
+| --- | --- | 
+| Get more training examples | High Variance | 
+| Try with smaller set features | High Variance | 
+| Get additional features | High Bias | 
+| Add polynomial degrees | High Bias |
+| Decrease Lambda (Regularization factor) | High Bias |
+| Increase Lambda (Regularization factor) | High Variance |
 
+## Reduce Bias / Variance in Neural Network
+
+![bias-variance-reg-Page-2](https://user-images.githubusercontent.com/30515738/216845357-fc184f2f-1f12-4e8d-aef7-c93be49d70a7.png)
 
 
 
