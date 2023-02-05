@@ -10,6 +10,17 @@
 | Model Trait | Test Data Error | Validation Data Error | 
 | --- | --- | --- |
 | Bias (Underfit) | High | High |
-| Variance (Overfit) | Low | High |
+| Variance (Overfit) | Very Low | High |
 | Right Fit | Low | Low | 
+
+
+## Impact of Regularization on Bias and Variance
+- Regularization is about adding a numerical factor to loss function that increases or reduces the effect of parameters (w) 
+<img width="917" alt="Screen Shot 2023-02-05 at 12 46 37 PM" src="https://user-images.githubusercontent.com/30515738/216836130-f750262d-76e1-4e07-9cfd-cf55ad884b45.png">
+
+- If `Lambda` is chosen to be a very high number (say 10,000), then the effect of all `W` parameters reduce significantly and the whole equation becomes just `b`. This will cause `high bias` or under fitting.
+- On the contrast side if `Lambda` is chosen to be a very low number (say 0.0001), then the effect of all `W` parameters will significantly impact the algorithm. This will cause `high variance` or over fitting.
+
+![bias-variance-reg v1](https://user-images.githubusercontent.com/30515738/216837106-9be19ada-d16c-41b7-908d-40be6ac21257.png)
+
 
