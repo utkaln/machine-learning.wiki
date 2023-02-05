@@ -36,7 +36,12 @@
 <img width="446" alt="Screen Shot 2023-01-22 at 7 47 52 PM" src="https://user-images.githubusercontent.com/30515738/213949691-b1025a4d-3d0a-48ab-98f4-3a6f4f019aa5.png">
 
 
+## Regularization in Neural Network
 
+<img width="647" alt="Screen Shot 2023-02-05 at 4 20 19 PM" src="https://user-images.githubusercontent.com/30515738/216847144-586bdfe7-eb66-488f-9273-fb36e5dc21e1.png">
+
+Regularized Model:
+`L1 = Dense(units=20, activation='relu', kernel_regularizer=L2(0.01))`
 
 
 
