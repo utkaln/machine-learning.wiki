@@ -5,11 +5,11 @@
   * Compare different **Neural Network Architectures**
 
 
-## Detect Bias or High Variance
+## Detect - Bias or Variance
 
 | Model Trait | Test Data Error | Validation Data Error | 
 | --- | --- | --- |
 | Bias (Underfit) | High | High |
-| High Variance (Overfit) | Low | High |
+| Variance (Overfit) | Low | High |
 | Right Fit | Low | Low | 
 
