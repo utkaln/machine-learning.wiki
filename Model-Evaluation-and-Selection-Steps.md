@@ -1,3 +1,5 @@
+## Impact of Degree of Polynomial on Bias and Variance
+
 * There are several factors to be taken into account to choose the right model and right parameters. This is done by:
   * Splitting data to `training`, `validation` and `test` sets
   * Evaluate how the model performs in `regression` model vs. `classification` model
@@ -5,13 +7,13 @@
   * Compare different **Neural Network Architectures**
 
 
-## Detect - Bias or Variance
+### Detect - Bias or Variance 
 
-| Model Trait | Test Data Error | Validation Data Error | 
-| --- | --- | --- |
-| Bias (Underfit) | High | High |
-| Variance (Overfit) | Very Low | High |
-| Right Fit | Low | Low | 
+| Model Trait | Test Data Error | Validation Data Error | Degree | 
+| --- | --- | --- | --- |
+| Bias (Underfit) | High | High | Low |
+| Variance (Overfit) | Very Low | High | High | 
+| Right Fit | Low | Low | Middle | 
 
 
 ## Impact of Regularization on Bias and Variance
@@ -20,6 +22,12 @@
 
 - If `Lambda` is chosen to be a very high number (say 10,000), then the effect of all `W` parameters reduce significantly and the whole equation becomes just `b`. This will cause `high bias` or under fitting.
 - On the contrast side if `Lambda` is chosen to be a very low number (say 0.0001), then the effect of all `W` parameters will significantly impact the algorithm. This will cause `high variance` or over fitting.
+
+| Model Trait | Test Data Error | Validation Data Error | Lambda | 
+| --- | --- | --- | --- |
+| Bias (Underfit) | High | High | Very High |
+| Variance (Overfit) | Very Low | High | Very Low | 
+| Right Fit | Low | Low | Middle | Middle | 
 
 ![bias-variance-reg v1](https://user-images.githubusercontent.com/30515738/216837106-9be19ada-d16c-41b7-908d-40be6ac21257.png)
 
