@@ -9,6 +9,7 @@ Welcome to the machine-learning wiki!
 - [[Neural-Network-Advanced]]
 - Basics of [[Matrix-Multiplication]]
 - [[Model-Evaluation-and-Selection-Steps]]
+- [[Transfer-Learning---Neural-Network]]
 
 ## Ideal Models
 
