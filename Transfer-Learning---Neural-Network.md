@@ -1,0 +1,2 @@
+- This is an interesting concept where similar type of input and output can leverage learning from each other
+- In Transfer learning all the hidden layers can be reused by new model with just the output layer modified for the required purpose
