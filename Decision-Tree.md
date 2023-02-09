@@ -25,6 +25,7 @@
 - At a **Decision Node**, a weighted average of probability of left node and right node is calculated. The decision tree that shows the biggest difference from the probability at the root is the most preferred split to go to
 
 Illustration below:
+
 ![decision-tree-InformationGain](https://user-images.githubusercontent.com/30515738/217818889-4923b71d-85cc-469f-8ba6-735ad72b85de.png)
 
 ## Summary of Decision Tree Flow
