@@ -1,6 +1,7 @@
 ## Decision Tree Basics
 - Classify based on features that intermittently cluster similar items together, eventually driving to final classification
 - Select the feature that can quickly Narrow down to decisive results
+
 ![decision-tree v1](https://user-images.githubusercontent.com/30515738/217702336-299beebb-bea0-4f9d-bd43-e899cea788fe.png)
 
 
@@ -46,5 +47,20 @@ Illustration below:
 - The optimal number of rounds of creating sample is about 100. Larger sample usually does not provide any significant higher accuracy
 
 ## XGBoost
+- Full form: e**X**treme **G**radient **Boost**ing
 - Algorithm that works with `Tree Ensemble` by providing more focus on the misclassified predictions from previous round 
+
+---------------------------------------------------
+
+## Decision Tree Vs. Neural Network
+
+| Decision Tree | Neural Network |
+| --- | --- | 
+| Works well on Structured Data | Works well on Structured and Unstructured Data |
+| Recommended for Tabular Data | Recommended for Speech, Text, Video type Data | 
+| Faster Processing | Slower Processing | 
+| Human Interpretable | Not Easy for Humans to Interpret | 
+| Can't leverage Transfer Learning | Transfer Learning can help improve accuracy | 
+| Mostly works as one model for one system | Multiple Networks can be strung together in a System to build with multiple models |
+
 
