@@ -1,4 +1,4 @@
-## Basics
+## Decision Tree Basics
 - Classify based on features that intermittently cluster similar items together, eventually driving to final classification
 - Select the feature that can quickly Narrow down to decisive results
 ![decision-tree v1](https://user-images.githubusercontent.com/30515738/217702336-299beebb-bea0-4f9d-bd43-e899cea788fe.png)
@@ -38,3 +38,8 @@ Illustration below:
   * When Splitting a result will **Exceed Maximum Depth of Tree Decided**
   * When **Number of Examples in a node is Below Threshold**
   
+---------------------------------------------------
+
+## Tree Ensemble
+- Multiple independent decision trees are used to make a decision based on majority 
+
