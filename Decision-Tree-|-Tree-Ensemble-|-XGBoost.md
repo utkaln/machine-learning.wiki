@@ -45,3 +45,6 @@ Illustration below:
 - This is achieved by creating sample with replacement
 - The optimal number of rounds of creating sample is about 100. Larger sample usually does not provide any significant higher accuracy
 
+## XGBoost
+- Algorithm that works with `Tree Ensemble` by providing more focus on the misclassified predictions from previous round 
+
