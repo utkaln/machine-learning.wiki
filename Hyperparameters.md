@@ -7,4 +7,6 @@
   * `min_samples_leaf`: The minimum number of samples required to be at a leaf node.
   * `max_features`: The maximum number of features to consider when looking for the best split.
   * `criterion`: The criterion used to evaluate the quality of a split. The commonly used criterion are "gini" and "entropy."
+  * `n_jobs`: The number of jobs to run in parallel for both fit and predict. Uses more number of CPUs
 
+[Example Usage](https://github.com/utkaln/machine-learning/blob/main/decision-tree/EnsembleXGBoost.py)
