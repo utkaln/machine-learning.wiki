@@ -49,6 +49,7 @@ Illustration below:
 ## XGBoost
 - Full form: e**X**treme **G**radient **Boost**ing
 - Algorithm that works with `Tree Ensemble` by providing more focus on the misclassified predictions from previous round 
+- It reduces error using the following mechanism - In contrast to `Random Forest` which creates unrelated decision trees, XGBoost creates trees fitting one after the other to minimize the error
 
 ---------------------------------------------------
 
