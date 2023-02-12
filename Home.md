@@ -13,10 +13,19 @@ Welcome to the machine-learning wiki!
 - [Decision Tree | Random Forest | XGBoost ](Decision-Tree-%7C-Tree-Ensemble-%7C-XGBoost)
 - [[Hyperparameters]]
 
-## Ideal Models
+## Supervised Vs. Unsupervised Learning
+| Supervised | Unsupervised | 
+| --- | --- |
+| Training Set has a known output, based on which new data predicts | There is no output, rather models predict similar dataset to a group or pattern | 
+| Popular Algorithms: Linear Regression, Classification, Neural Network, Decision Tree | Clustering, Regenerative | 
+| Problems Solved: Predict Continuous Number, Discrete Value, Detection, Computer Vision, Text Analysis | Recommendation, Text Generation, Art  Generation |
 
 
-## Types of Activation
+### Supervised Learning
+
+
+### Neural Network - Types of Activation
+
 | Name | Representation | Pros | Cons | 
 | --- | --- | --- | --- | 
 | Linear Regression | `f(x) = w*x + b` | Expected output is continuous number value | Slow to find Gradient Descent | 
@@ -32,7 +41,7 @@ Welcome to the machine-learning wiki!
   - Swish
 
 
-## Choice of Model (Activation Function)
+### Choice of Model (Activation Function)
 - This is more applicable to Neural Network
 - The choice is dependent on the output of the layer
 
@@ -45,7 +54,7 @@ Welcome to the machine-learning wiki!
 
 
 
-## Steps of Training Data for Prediction
+### Steps of Training Data for Prediction
 - Contrast between Logistic Regression (Using Numpy) vs. Neural Network (using Tensorflow)
 - This example uses `Logistic Regression` for illustration purpose. Other than defining model every other step stays the same regardless of what activation function is chosen
 
@@ -55,3 +64,7 @@ Welcome to the machine-learning wiki!
 | 2. Compute Loss and Cost (avg. Loss) | `loss = -y * np.log(f_x) - (1-y) * np.log(1 - f_x)` | `model.compile(loss = BinaryCrossentropy())` | 
 | 3. Minimize Loss (Gradient Descent) | `w = w - alpha * dj_dw` `b = b - alpha * dj_db` | `model.fit(X,y, epochs=100)` |
  
+------------------------------
+
+## Unsupervised Learning
+
