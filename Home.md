@@ -68,3 +68,9 @@ Welcome to the machine-learning wiki!
 
 ## Unsupervised Learning
 
+### K-means Cluster Algorithm
+* **Step 1** : Choose how many means or centroids to choose `(k)`. The centroids have the same dimensions as of the sample dataset, which is denoted as `(n)`
+* **Step 2** : Start the loop to first Assign points `(m)` to the nearest cluster centroid `c[i]` up to cluster count `(k)` 
+* **Step 3** : In the loop that started in the previous step, move the Cluster Centroid `c[i]` to the mean of the points in the previous cluster
+* **Exception** : In case a centroid has no data associated, then eliminate that from the centroid calculation in the next round. Or reinitialize the centroids by randomizing
+
