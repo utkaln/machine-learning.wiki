@@ -4,6 +4,13 @@
 * It is important to carefully choose features as it is unsupervised, hence choose features to be Gaussian distribution type
 * Simple way to remember is to choose the threshold to 5% and consider `p(x) > 5%` as good and `p(x) < 5%` is anomaly
 
+## Gaussian Distribution (Normal Distribution)
+
+<img width="375" alt="Screen Shot 2023-02-17 at 9 51 48 PM" src="https://user-images.githubusercontent.com/30515738/219827980-e0911649-6241-45ec-a45e-ac4ec9e9cf0f.png">
+
+<img width="425" alt="Screen Shot 2023-02-17 at 9 52 29 PM" src="https://user-images.githubusercontent.com/30515738/219828011-1edd3a36-285e-4ae3-83b5-63007fcfbc92.png">
+
+
 
 ### Feature Selection Criteria
 * Draw a histogram to find if the feature follows Gaussian Distribution
