@@ -12,6 +12,8 @@ Welcome to the machine-learning wiki!
 - [[Transfer-Learning---Neural-Network]]
 - [Decision Tree | Random Forest | XGBoost ](Decision-Tree-%7C-Tree-Ensemble-%7C-XGBoost)
 - [[Hyperparameters]]
+- [[K-Means-Clustering]]
+- [[Anomaly-Detection]]
 
 ## Supervised Vs. Unsupervised Learning
 | Supervised | Unsupervised | 
