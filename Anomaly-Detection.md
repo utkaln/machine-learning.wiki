@@ -10,6 +10,11 @@
 
 <img width="425" alt="Screen Shot 2023-02-17 at 9 52 29 PM" src="https://user-images.githubusercontent.com/30515738/219828011-1edd3a36-285e-4ae3-83b5-63007fcfbc92.png">
 
+Where
+
+<img width="337" alt="Screen Shot 2023-02-17 at 9 53 39 PM" src="https://user-images.githubusercontent.com/30515738/219828070-277fe5d3-d604-49e7-a527-073d59e77902.png">
+
+
 
 
 ### Feature Selection Criteria
