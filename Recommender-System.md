@@ -1,0 +1,18 @@
+## Recommendation Similar to Regression
+* Recommendation system can be decomposed into series of linear regression aggregated over many users and many features
+* The major difference is that in this case the X labels of dataset is missing and that is the objective of the recommendation. The system learns from the rating given by other users as a result from the Linear Regression format of `(w * x) + b`. In case of recommendation `x` is unknown and `w` and `b` are unknown.
+* **Cost Function** in this case is not just a function of `w` and `b`. Rather it also includes `x`
+
+## Recommendation Similar to Classification
+* A simpler rating process can be summarized as binary value - 0 or 1
+  * Examples
+
+| 1 | 0 | ? | 
+| --- | --- | --- |
+| Liked | Did not Like | Did not Engage | 
+| Rated | Did not Like | Did not Respond |
+| Clicked | Did not Click | Was not Presented |
+| Watched more than 30 seconds | Watched less than 30 seconds | Was not Presented | 
+
+* **Prediction** in this case can be done by aggregating the **Sigmoid** function over all the users
+* **Cost Function** in this case is similar to that of **Logistic Regression**, with only additional factoring of aggregating it over all users
