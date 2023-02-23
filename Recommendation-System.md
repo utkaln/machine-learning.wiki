@@ -20,3 +20,12 @@
 
 ## Collaborative Filtering System
 - Identify similar set of data by collecting features from large amount of data from many users
+
+
+## Mean Normalization
+- Allows to predict value of new unknown data by not making the parameters to `zero` value
+- Also increases the speed of gradient descent
+
+## Tensorflow for Gradient Descent Calculation
+- `tf.GradientTape()` provides cost function
+- `tf.gradient()` returns the partial derivative that helps minimize the parameter to minimize the cost
