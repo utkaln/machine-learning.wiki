@@ -12,4 +12,6 @@
 
 [[Anomaly-Detection]]
 
+[[Recommendation-System]]
+
 [[Interesting-Datasets]]
