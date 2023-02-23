@@ -14,6 +14,7 @@ Welcome to the machine-learning wiki!
 - [[Hyperparameters]]
 - [[K-Means-Clustering]]
 - [[Anomaly-Detection]]
+- [[Recommendation-System]]
 
 ## Supervised Vs. Unsupervised Learning
 | Supervised | Unsupervised | 
