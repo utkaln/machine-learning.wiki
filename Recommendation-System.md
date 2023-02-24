@@ -29,6 +29,7 @@
 ## Tensorflow for Gradient Descent Calculation
 
 Reference to Gradient Descent Diagram
+
 <img width="461" alt="lin-regression" src="https://user-images.githubusercontent.com/30515738/211234356-70ba739e-8bd5-41cd-86ba-de80fb80276e.png">
 
 - `tf.GradientTape()` provides cost function
