@@ -33,4 +33,9 @@ Reference to Gradient Descent Diagram
 <img width="461" alt="lin-regression" src="https://user-images.githubusercontent.com/30515738/211234356-70ba739e-8bd5-41cd-86ba-de80fb80276e.png">
 
 - `tf.GradientTape()` provides cost function
-- `tf.gradient()` returns the partial derivative that helps minimize the parameter to minimize the cost
+- `tape.gradient()` returns the partial derivative that helps minimize the parameter to minimize the cost
+- `w.assign_add(-alpha * dJdw)` is the part that repeatedly applies optimization to w
+
+
+## Collaborative Filtering (Related Items Recommendation)
+
