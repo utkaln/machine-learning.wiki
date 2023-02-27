@@ -37,5 +37,13 @@ Reference to Gradient Descent Diagram
 - `w.assign_add(-alpha * dJdw)` is the part that repeatedly applies optimization to w
 
 
-## Collaborative Filtering (Related Items Recommendation)
+## Collaborative Filtering Recommender System 
+- This algorithm is used to find what is more likely rating of a product or dataset based on given user ratings
+- It can be represented using linear regression equation ` w * x + b` , where w = vector for user that represents user's choice, x = vector for data (product) , b = scalar part of the user vector
+- It generates Two vectors:
+  - Vector for each user for the parameters that represents the ratings of the user `w`
+  - Vector for each product (data) of same size as that of w presented as `x`
+  - The dot product of above to vector and adding the scalar part is representative of likely rating by the user
+
+
 
